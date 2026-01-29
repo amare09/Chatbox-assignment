@@ -1,0 +1,86 @@
+.container{
+width: 900px;
+display: flex;
+overflow: hidden;
+margin: 60px;
+height: 500px;
+box-shadow: 0 0 7px #B388EB;
+
+
+}
+body{
+background: linear-gradient( 135deg,#B388EB,#7B6CF6);
+
+
+
+
+}
+
+
+#chat{
+padding: 60px 40px;
+background-color: #12B5CB;
+display: flex;
+flex-direction: column;
+width: 45%;
+}
+#hchat{
+color: white;
+font-family: 'Montserrat', sans-serif;
+font-weight: 700;
+text-shadow: 0 0 2px white;
+text-align: center;
+}
+#pchat{
+color: white;
+text-align: center;
+
+} 
+#contactform{width: 55%;
+padding: 50px 40px;
+background-color: #ffffff;
+
+
+}
+p{ color: black;}
+#contact{
+color: black;
+font-family: 'Montserrat', sans-serif;
+font-weight: 700;
+text-align: center;
+text-shadow: 0 0 5px black;
+}
+
+
+input[type="name"],input[type="email"],input[type="tel"],input[type="text"]{
+
+width: 75%;
+height: 25px;
+border: none;
+background-color: rgb(221, 217, 217);
+
+}
+textarea{
+background-color:rgb(218, 207, 207) ;
+border: none;
+
+
+}
+button{
+    background-color: #12B5CB;
+border: none;
+text-align: center;
+color: #ffffff;
+border-radius: 10px;
+width: 100px;
+height: 30px;
+justify-content: center;
+
+}
+.center-button{
+
+    position: absolute;
+    top: 102%;
+    bottom:0%;
+    right: 30%;
+}
